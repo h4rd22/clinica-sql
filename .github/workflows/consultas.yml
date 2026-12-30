@@ -1,0 +1,24 @@
+name: Consultas
+
+on: [push, pull_request]
+
+jobs:
+  consultas:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: teste
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: teste
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rodar e comparar com o resultado esperado
+        run: |
+          psql -q -v ON_ERROR_STOP=1 -f 01_tabelas.sql -f 02_dados.sql -f 03_consultas.sql > saida.txt
+          diff resultado.txt saida.txt

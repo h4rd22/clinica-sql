@@ -1,0 +1,46 @@
+1. Especialidades e seus médicos, inclusive as que estão sem médico
+ especialidade |    medico    
+---------------+--------------
+ Cardiologia   | Renata Couto
+ Clínica Geral | Fábio Teles
+ Clínica Geral | Lívia Moura
+ Dermatologia  | 
+ Ortopedia     | Sérgio Pinho
+(5 rows)
+
+2. Valor de cada consulta realizada
+ id_consulta |   paciente   | total  
+-------------+--------------+--------
+           6 | Dalva Nunes  | 440.00
+           4 | Yasmin Rocha | 380.00
+           7 | Helena Prado | 370.00
+           3 | Otávio Lemos | 320.00
+           1 | Helena Prado | 290.00
+           2 | Helena Prado | 200.00
+           8 | Dalva Nunes  | 200.00
+(7 rows)
+
+3. Consultas por cidade, contando as cidades sem nenhuma
+  cidade   | qtd_consultas 
+-----------+---------------
+ São Paulo |             5
+ Campinas  |             3
+ Santos    |             1
+ Sorocaba  |             0
+(4 rows)
+
+4. Pacientes que gastaram mais de R$ 300 em 2025
+   paciente   | total_gasto 
+--------------+-------------
+ Dalva Nunes  |      640.00
+ Helena Prado |      570.00
+ Yasmin Rocha |      380.00
+ Otávio Lemos |      320.00
+(4 rows)
+
+5. Consultas realizadas que ainda não foram pagas
+ id_consulta |  paciente   | data_consulta 
+-------------+-------------+---------------
+           8 | Dalva Nunes | 2025-05-09
+(1 row)
+
