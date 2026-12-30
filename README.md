@@ -1,6 +1,6 @@
 # Clínica SQL
 
-Banco de dados de uma clínica médica em PostgreSQL, com sete tabelas, dados fictícios e cinco consultas que respondem perguntas do dia a dia: quem ainda não pagou, quais cidades não têm nenhuma consulta, quanto cada paciente gastou.
+Banco de dados de uma clínica médica em Oracle, com sete tabelas, dados fictícios e cinco consultas que respondem perguntas do dia a dia: quem ainda não pagou, quais cidades não têm nenhuma consulta, quanto cada paciente gastou.
 
 ```mermaid
 erDiagram
@@ -14,10 +14,11 @@ erDiagram
 
 ## Rodar
 
-```bash
-createdb clinica
-psql -d clinica -f 01_tabelas.sql -f 02_dados.sql -f 03_consultas.sql
-```
+No SQL Developer, abra e execute cada arquivo com F5, nesta ordem:
+
+1. `01_tabelas.sql` cria as tabelas.
+2. `02_dados.sql` insere os dados.
+3. `03_consultas.sql` mostra as cinco consultas.
 
 A saída esperada está em [`resultado.txt`](resultado.txt).
 
